@@ -140,7 +140,16 @@ img,svg{display:block;max-width:100%}
 .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,6.6vw,96px);line-height:1.0;letter-spacing:-.025em;margin:22px 0 28px}
 .hero h1 em{font-style:italic;color:var(--gold)}
 .hero-sub{font-size:clamp(16px,1.35vw,18px);color:var(--ink-2);max-width:520px;margin-bottom:36px}
-.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:28px}
+.avail{max-width:560px}
+.avail-q{margin-bottom:14px}
+.avail-row{display:flex;align-items:stretch;border:1px solid var(--line-2);background:#fff;box-shadow:0 18px 40px -28px rgba(10,31,68,.4)}
+.avail-sel{flex:1;display:flex;flex-direction:column;justify-content:center;gap:2px;padding:10px 18px;min-width:0}
+.avail-sel .label{font-size:10px}
+.avail-sel select{border:0;background:transparent;font-size:18px;padding:2px 22px 2px 0;outline:none;appearance:none;-webkit-appearance:none;cursor:pointer;width:100%;background-image:linear-gradient(45deg,transparent 50%,var(--ink-3) 50%),linear-gradient(135deg,var(--ink-3) 50%,transparent 50%);background-position:calc(100% - 10px) 55%,calc(100% - 5px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+.avail-row .btn{height:auto;min-height:62px;margin:-1px -1px -1px 0;--slant:14px;padding:0 30px 0 36px;clip-path:polygon(var(--slant) 0,100% 0,100% 100%,0 100%)}
+.avail-msg{min-height:26px;margin-top:14px;font-size:15px;color:var(--ink-2)}
+.avail-msg b{color:var(--gold);font-weight:600}
+.avail-msg.bad{color:#c0362c}
 
 /* Example report card */
 .report{position:relative;background:#fff;border:1px solid var(--line);padding:26px 26px 22px;box-shadow:0 40px 80px -36px rgba(10,31,68,.35)}
@@ -353,6 +362,8 @@ img,svg{display:block;max-width:100%}
 @media (max-width:760px){
   .hero{padding-top:108px}
   .hdr-r .btn{display:none}
+  .avail-row{flex-direction:column}
+  .avail-row .btn{min-height:54px;margin:0;clip-path:none}
   .stats{grid-template-columns:1fr 1fr}
   .stat:nth-child(3){padding-left:0;border-left:0}
   .stat:nth-child(n+3){border-top:1px solid var(--line)}
@@ -414,10 +425,17 @@ img,svg{display:block;max-width:100%}
         <span class="chip">Lead generation for Irish tradesmen</span>
         <h1 id="hero-h">The phone stops ringing when you stop being <em>found.</em></h1>
         <p class="hero-sub">We put your business in front of homeowners who are searching Google for your trade right now, so enquiries keep coming in while you're on the tools.</p>
-        <div class="hero-cta">
-          <a href="#book" class="btn" data-book>Book a free 15-minute call <span class="arr">→</span></a>
-          <a href="#how" class="link">How it works</a>
-        </div>
+        <form class="avail" id="avail" action="#book" novalidate>
+          <p class="label avail-q">We take on a limited number of tradesmen per county</p>
+          <div class="avail-row">
+            <label class="avail-sel">
+              <span class="label">Your county</span>
+              <select id="a-county" name="county" aria-label="Your county"><option value="">Select county</option><option>Carlow</option><option>Cavan</option><option>Clare</option><option>Cork</option><option>Donegal</option><option>Dublin</option><option>Galway</option><option>Kerry</option><option>Kildare</option><option>Kilkenny</option><option>Laois</option><option>Leitrim</option><option>Limerick</option><option>Longford</option><option>Louth</option><option>Mayo</option><option>Meath</option><option>Monaghan</option><option>Offaly</option><option>Roscommon</option><option>Sligo</option><option>Tipperary</option><option>Waterford</option><option>Westmeath</option><option>Wexford</option><option>Wicklow</option><option>Northern Ireland</option></select>
+            </label>
+            <button type="submit" class="btn">Check availability <span class="arr">→</span></button>
+          </div>
+          <p class="avail-msg" id="a-msg" aria-live="polite"></p>
+        </form>
       </div>
 
       <aside class="report rv" aria-label="Example of the weekly report">
@@ -775,7 +793,7 @@ img,svg{display:block;max-width:100%}
   </div>
 </footer>
 
-<div class="mcta" id="mcta"><a href="#book" class="btn" data-book>Book a free call <span class="arr">→</span></a></div>
+<div class="mcta" id="mcta"><a href="#top" class="btn" data-check>Check your county <span class="arr">→</span></a></div>
 
 <script>
 document.documentElement.classList.add('js');
@@ -901,6 +919,35 @@ document.documentElement.classList.add('js');
   bind('f-biz', 'cd-name', 'Your business');
   bind('f-trade', 'cd-trade', 'To follow');
   bind('f-county', 'cd-county', 'Ireland');
+
+  // County availability check, then glide down to book
+  // To mark a county as full, add it here, e.g. ['Dublin'].
+  var FULL = [];
+  var af = document.getElementById('avail'), ac = document.getElementById('a-county'), am = document.getElementById('a-msg');
+  af.addEventListener('submit', function(e){
+    e.preventDefault();
+    var c = ac.value;
+    am.classList.remove('bad');
+    if (!c){ am.classList.add('bad'); am.textContent = 'Pick your county first.'; ac.focus(); return; }
+    var full = FULL.indexOf(c) > -1;
+    am.innerHTML = full
+      ? 'We\'re full in <b>' + c + '</b> right now. Book a call and we\'ll put you first in line.'
+      : 'Good news: <b>' + c + '</b> is available. Taking you to book your call…';
+    var fc = document.getElementById('f-county');
+    fc.value = c; fc.dispatchEvent(new Event('input'));
+    setTimeout(function(){
+      glide(document.getElementById('book'));
+      history.replaceState(null, '', '#book');
+      setTimeout(function(){ document.getElementById('f-name').focus({preventScroll:true}); }, reduce ? 0 : 1700);
+    }, reduce ? 0 : 900);
+  });
+  document.querySelectorAll('[data-check]').forEach(function(b){
+    b.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      glide(document.body);
+      setTimeout(function(){ ac.focus({preventScroll:true}); }, reduce ? 0 : 1200);
+    });
+  });
 })();
 </script>
 </body>
