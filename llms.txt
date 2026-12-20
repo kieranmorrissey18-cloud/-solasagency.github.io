@@ -1,27 +1,42 @@
 # Solas Agency
 
-> Solas is a lead generation agency for tradesmen in Ireland. We run Google Ads, Google Business Profile and Instagram/Facebook content for residential trades (builders, roofers, electricians, plumbers, landscapers, plasterers, carpenters, kitchen and bathroom fitters, painters and decorators, tilers) so homeowners searching for their trade find and call them.
+> Solas Agency is a lead generation agency in Cork, Ireland, that books home surveys for established kitchen and bathroom companies anywhere in Ireland. It runs Facebook, Instagram and Google ads, checks every enquiry for project, area, timing and budget, and follows up to book home surveys with homeowners who are ready to talk, done for you over 90 days. Founded by Kieran Morrissey. One kitchen and bathroom company per county.
 
-Website: https://solasagency.ie/
-Founder: Kieran Morrissey
-Area served: all of Ireland
-Book a free 15-minute call: https://solasagency.ie/#book
+Solas Agency is a private company registered in Ireland (CRO 784952). It is not SOLAS, Ireland's further education and training authority.
 
 ## Services
 
-- Google Ads management: keyword research, ad writing, call tracking and weekly optimisation. Ad spend is paid by the client directly to Google; Solas never holds or marks up the budget.
-- Google Business Profile: setup, optimisation, photos of work, review strategy and monthly updates for local map rankings.
-- Social media: Instagram and Facebook posts made from the client's project photos, sent over WhatsApp.
+- Booked home surveys for established Irish kitchen and bathroom companies
+- Facebook and Instagram ads built from the client's own finished kitchens and bathrooms
+- Google Search ads for homeowners already searching for a kitchen or bathroom company
+- Landing pages and forms that ask about the project, area, timing and budget before anyone can enquire
+- Enquiry checking by Solas, fast follow up and booking of home surveys into the client's diary
+- Weekly reporting of what came in, by name
+- Clients pay ad spend directly to Meta or Google and own their ad accounts
 
-## Cost
+## Who it serves
 
-- The monthly fee is quoted on a free 15-minute call, based on the trade, area and goals.
-- Three-month minimum, then rolling monthly.
-- Ad spend is separate and paid directly by the client to Google or Meta. Solas never holds or marks it up.
+- Established kitchen and bathroom companies in Ireland: design and install firms, showrooms, supply and fit companies, fitters and bathroom specialists
+- Owners with crews or vans on the road who can take on more surveys
+- Based in Cork, working with companies across Ireland, one company per county
 
-## Key facts
+## Key pages
 
-- Typical cost per qualified enquiry through Google Ads for trades: €15–40.
-- Accounts go live in week one; enquiries usually start in week two.
-- Weekly report covers calls generated, cost per lead and ad spend used. No impressions or follower counts.
-- The client's only task is sending project photos on WhatsApp.
+- [Home](https://solasagency.ie/): booked home surveys for Irish kitchen and bathroom companies
+- [Kitchen and bathroom company marketing in Ireland](https://solasagency.ie/kitchen-bathroom-company-marketing-ireland/): how it works, who it is for, FAQ
+- [Marketing for kitchen companies](https://solasagency.ie/kitchen-companies/)
+- [Marketing for bathroom companies](https://solasagency.ie/bathroom-companies/)
+- [Lead generation agency in Cork](https://solasagency.ie/lead-generation-agency-cork/)
+- [Facebook ads agency in Cork](https://solasagency.ie/facebook-ads-agency-cork/)
+- [Google ads agency in Cork](https://solasagency.ie/google-ads-agency-cork/)
+- [Who we serve](https://solasagency.ie/who-we-serve/)
+- [About Solas and Kieran Morrissey](https://solasagency.ie/about-us/)
+- [Privacy policy](https://solasagency.ie/privacy-policy/)
+
+## Contact
+
+- Kieran Morrissey, founder
+- Phone: 083 834 1503 (+353 83 834 1503)
+- Email: kieran@solasagency.ie
+- Check if your county is open: https://book.solasagency.ie/calendar
+- Location: Cork, Ireland (no public street address; works with companies nationwide)

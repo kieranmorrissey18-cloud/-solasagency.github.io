@@ -1,26 +1,5 @@
-# Solas Agency: search engines and AI assistants are welcome.
+# Solas Agency: all public pages may be crawled, including by AI search crawlers.
 User-agent: *
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Google-Extended
 Allow: /
 
 Sitemap: https://solasagency.ie/sitemap.xml
