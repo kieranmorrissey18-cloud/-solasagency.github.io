@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Booked Home Surveys for Kitchen &amp; Bathroom Companies | Solas</title>
+<title>Booked Home Surveys for Kitchen &amp; Bathroom Firms | Solas</title>
 <meta name="description" content="Solas Agency is a lead generation agency in Cork. We book home surveys for established Irish kitchen and bathroom companies, done for you over 90 days.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://solasagency.ie/">
@@ -47,7 +47,6 @@
         "https://maps.google.com/maps?cid=7380689535427831697",
         "https://www.facebook.com/profile.php?id=61593217921608",
         "https://www.instagram.com/solasagency/",
-        "https://www.linkedin.com/company/solas-agency",
         "https://locallyirish.ie/business/solas-agency"
       ],
       "address": {
@@ -174,6 +173,9 @@
         "url": "https://solasagency.ie/assets/img/og-solas.jpg",
         "width": 1200,
         "height": 630
+      },
+      "breadcrumb": {
+        "@id": "https://solasagency.ie/#breadcrumb"
       }
     },
     {
@@ -268,6 +270,18 @@
             "@type": "Answer",
             "text": "No. Solas Agency is a private agency based in Cork. SOLAS is Ireland's state further education and training authority."
           }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://solasagency.ie/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://solasagency.ie/"
         }
       ]
     }
@@ -412,7 +426,7 @@ img,svg,video{display:block;max-width:100%}
 
 /* Problem */
 .lit{font-family:var(--serif);font-weight:400;font-size:clamp(26px,3vw,42px);line-height:1.28;letter-spacing:-.012em;max-width:980px;margin-top:28px}
-.js .lit .w{opacity:.18;transition:opacity .5s}
+.js .lit .w{opacity:.32;transition:opacity .5s}
 .js .lit .w.on{opacity:1}
 .pains{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
 .pain{padding:26px 28px 0 0}
@@ -568,7 +582,7 @@ img,svg,video{display:block;max-width:100%}
 .ftr .logo em{color:#8fb0ff}
 .ftr .logo img{filter:brightness(0) invert(1)}
 .ftr-grid p{color:rgba(255,255,255,.6);font-size:14px;max-width:360px;margin-top:16px}
-.ftr-grid h2{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:14px}
+.ftr-grid .fhd{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:14px}
 .ftr-grid ul{list-style:none}
 .ftr-grid li{padding:4px 0;font-size:15px}
 .ftr-grid li a{color:rgba(255,255,255,.8)}
@@ -586,8 +600,8 @@ img,svg,video{display:block;max-width:100%}
 .mcta{display:none}
 
 /* Reveal */
-.js .rv{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
-.js .rv.in{opacity:1;transform:none}
+.js .rv{transform:translateY(16px);transition:transform 1s var(--ease)}
+.js .rv.in{transform:none}
 
 @media (max-width:1180px){
   .nav{display:none}
@@ -653,7 +667,6 @@ img,svg,video{display:block;max-width:100%}
       <a href="who-we-serve/">Who We Serve</a>
       <a href="kitchen-companies/">Kitchen companies</a>
       <a href="bathroom-companies/">Bathroom companies</a>
-      <a href="lead-generation-agency-cork/">Cork agency</a>
     </nav>
     <div class="hdr-r">
       <a class="tel" href="tel:+353838341503">083 834 1503</a>
@@ -668,7 +681,6 @@ img,svg,video{display:block;max-width:100%}
   <a href="who-we-serve/">Who We Serve</a>
   <a href="kitchen-companies/">Kitchen companies</a>
   <a href="bathroom-companies/">Bathroom companies</a>
-  <a href="lead-generation-agency-cork/">Cork agency</a>
   <a class="tel" href="tel:+353838341503">083 834 1503</a>
   <a href="#top" class="btn" data-check>Check if your county is open <span class="arr">→</span></a>
 </nav>
@@ -681,7 +693,7 @@ img,svg,video{display:block;max-width:100%}
       <div>
         <span class="chip">For kitchen and bathroom company owners in Ireland</span>
         <h1 id="hero-h">Booked home surveys for Irish <em>kitchen and bathroom</em> companies.</h1>
-        <p class="hero-sub">Solas Agency is a <a href="lead-generation-agency-cork/">lead generation agency in Cork</a> that books home surveys for established Irish kitchen and bathroom companies. We run <a href="facebook-ads-agency-cork/">Facebook, Instagram</a> and <a href="google-ads-agency-cork/">Google ads</a>, check every enquiry and book the survey into your diary. You turn up, measure and quote.</p>
+        <p class="hero-sub">Solas Agency is a lead generation agency in Cork that books home surveys for established Irish kitchen and bathroom companies. We run Facebook, Instagram and Google ads, check every enquiry and book the survey into your diary. You turn up, measure and quote.</p>
 
         <form class="avail" id="avail" action="#book" novalidate>
           <p class="label avail-q">We work with one company per county</p>
@@ -695,16 +707,10 @@ img,svg,video{display:block;max-width:100%}
           <p class="avail-msg" id="a-msg" aria-live="polite"></p>
           <p class="avail-small">Then book a 30 minute call with Kieran. If we can't help, we'll tell you. By booking you agree to our <a href="privacy-policy/">privacy policy</a>.</p>
         </form>
-
-        <div class="ticks">
-          <span><i class="sq"></i>Your ad account, your card</span>
-          <span><i class="sq"></i>Done for you over 90 days</span>
-          <span><i class="sq"></i>Kitchen and bathroom companies only</span>
-        </div>
       </div>
 
-      <div class="hero-media rv">
-        <img src="assets/img/kitchen-navy-island-stools-700.webp" srcset="assets/img/kitchen-navy-island-stools-700.webp 700w, assets/img/kitchen-navy-island-stools.webp 1179w" sizes="(min-width: 1040px) 45vw, 92vw" width="1179" height="884" alt="Bar stools at a navy kitchen island under lantern pendants, by David Kiely Kitchens" fetchpriority="high">
+      <div class="hero-media">
+        <img fetchpriority="high" loading="eager" src="assets/img/kitchen-navy-island-stools-700.webp" srcset="assets/img/kitchen-navy-island-stools-700.webp 700w, assets/img/kitchen-navy-island-stools.webp 1179w" sizes="(min-width: 1040px) 45vw, 92vw" width="1179" height="884" alt="Bar stools at a navy kitchen island under lantern pendants, by David Kiely Kitchens" fetchpriority="high">
         <aside class="survey" aria-label="Example of a booked survey">
           <div class="survey-top"><span class="label blue">A booked survey</span><span class="label">Example</span></div>
           <dl>
@@ -734,23 +740,23 @@ img,svg,video{display:block;max-width:100%}
     <div class="marquee">
       <div class="marquee-inner">
         <ul class="marquee-track">
-          <li><img src="assets/img/clients/dsmart-renovations.png" alt="DSmart Renovations" width="94" height="44" decoding="async"></li>
-          <li><img src="assets/img/clients/jd-driveways.png" alt="JD Driveways" width="175" height="38" decoding="async"></li>
-          <li><img src="assets/img/clients/ssg-property-maintenance.png" alt="SSG Property Maintenance" width="184" height="44" decoding="async"></li>
-          <li class="logo-stack"><img src="assets/img/clients/david-kiely-kitchens.png" alt="David Kiely Kitchens" width="52" height="38" decoding="async"><span>David Kiely<br>Kitchens</span></li>
-          <li><img src="assets/img/clients/pgkr-design.png" alt="PGKR Design" width="72" height="68" decoding="async"></li>
-          <li class="logo-stack"><img src="assets/img/clients/enigma-design.png" alt="Enigma Design" width="38" height="38" decoding="async"><span>Enigma<br>Design</span></li>
-          <li><img src="assets/img/clients/primo-homes.png" alt="Primo Homes" width="71" height="62" decoding="async"></li>
-          <li><img src="assets/img/clients/west-of-ireland-windows-doors.png" alt="West of Ireland Windows and Doors" width="81" height="62" decoding="async"></li>
-          <li><img src="assets/img/clients/dmph.png" alt="Dylan Madden Plumbing and Heating (DMPH)" width="176" height="44" decoding="async"></li>
-          <li><img src="assets/img/clients/dac-solar-systems.png" alt="DAC Solar Systems" width="199" height="30" decoding="async"></li>
-          <li><img src="assets/img/clients/dc-solar.png" alt="DC Solar" width="175" height="30" decoding="async"></li>
-          <li class="logo-stack"><img src="assets/img/clients/root-two-tip-tree-surgeons.png" alt="Root Two Tip Tree Surgeons" width="38" height="38" decoding="async"><span>Root Two Tip<br>Tree Surgeons</span></li>
-          <li><img src="assets/img/clients/mwss.png" alt="Managed Workspace Solutions" width="141" height="30" decoding="async"></li>
-          <li><img src="assets/img/clients/cove-construction-renovation.png" alt="Cove Construction and Renovation" width="49" height="44" decoding="async"></li>
-          <li><img src="assets/img/clients/andrew-sullivan-feature-wall-furniture.png" alt="Andrew Sullivan Feature Wall Furniture" width="191" height="30" decoding="async"></li>
-          <li><img src="assets/img/clients/anthony-ryan-cabinetry.png" alt="Anthony Ryan Cabinetry" width="44" height="44" decoding="async"></li>
-          <li><img src="assets/img/clients/luxe-bathrooms.png" alt="Luxe Bathrooms" width="92" height="44" decoding="async"></li>
+          <li><img src="assets/img/clients/dsmart-renovations.png" alt="DSmart Renovations logo" width="94" height="44" decoding="async"></li>
+          <li><img src="assets/img/clients/jd-driveways.png" alt="JD Driveways logo" width="175" height="38" decoding="async"></li>
+          <li><img src="assets/img/clients/ssg-property-maintenance.png" alt="SSG Property Maintenance logo" width="184" height="44" decoding="async"></li>
+          <li class="logo-stack"><img src="assets/img/clients/david-kiely-kitchens.png" alt="David Kiely Kitchens logo" width="52" height="38" decoding="async"><span>David Kiely<br>Kitchens</span></li>
+          <li><img src="assets/img/clients/pgkr-design.png" alt="PGKR Design logo" width="72" height="68" decoding="async"></li>
+          <li class="logo-stack"><img src="assets/img/clients/enigma-design.png" alt="Enigma Design logo" width="38" height="38" decoding="async"><span>Enigma<br>Design</span></li>
+          <li><img src="assets/img/clients/primo-homes.png" alt="Primo Homes logo" width="71" height="62" decoding="async"></li>
+          <li><img src="assets/img/clients/west-of-ireland-windows-doors.png" alt="West of Ireland Windows and Doors logo" width="81" height="62" decoding="async"></li>
+          <li><img src="assets/img/clients/dmph.png" alt="Dylan Madden Plumbing and Heating (DMPH) logo" width="176" height="44" decoding="async"></li>
+          <li><img src="assets/img/clients/dac-solar-systems.png" alt="DAC Solar Systems logo" width="199" height="30" decoding="async"></li>
+          <li><img src="assets/img/clients/dc-solar.png" alt="DC Solar logo" width="175" height="30" decoding="async"></li>
+          <li class="logo-stack"><img src="assets/img/clients/root-two-tip-tree-surgeons.png" alt="Root Two Tip Tree Surgeons logo" width="38" height="38" decoding="async"><span>Root Two Tip<br>Tree Surgeons</span></li>
+          <li><img src="assets/img/clients/mwss.png" alt="Managed Workspace Solutions logo" width="141" height="30" decoding="async"></li>
+          <li><img src="assets/img/clients/cove-construction-renovation.png" alt="Cove Construction and Renovation logo" width="49" height="44" decoding="async"></li>
+          <li><img src="assets/img/clients/andrew-sullivan-feature-wall-furniture.png" alt="Andrew Sullivan Feature Wall Furniture logo" width="191" height="30" decoding="async"></li>
+          <li><img src="assets/img/clients/anthony-ryan-cabinetry.png" alt="Anthony Ryan Cabinetry logo" width="44" height="44" decoding="async"></li>
+          <li><img src="assets/img/clients/luxe-bathrooms.png" alt="Luxe Bathrooms logo" width="92" height="44" decoding="async"></li>
         </ul>
         <ul class="marquee-track" aria-hidden="true">
           <li><img src="assets/img/clients/dsmart-renovations.png" alt="" width="94" height="44" decoding="async"></li>
@@ -814,7 +820,7 @@ img,svg,video{display:block;max-width:100%}
   <div class="wrap sec-grid">
     <div class="sec-tag"><span class="num">03</span><span class="label blue">How it works</span></div>
     <div>
-      <h2 class="h" id="how-h">Booked home surveys for kitchen and bathroom companies: <em>how it works.</em></h2>
+      <h2 class="h" id="how-h">How it <em>works.</em></h2>
       <p class="intro">We book the survey. You turn up and quote.</p>
     </div>
   </div>
@@ -900,8 +906,8 @@ img,svg,video{display:block;max-width:100%}
     <div class="quote rv">
       <p class="label">From a client</p>
       <div>
-        <blockquote>“You're keeping us busy. I've looked at one job and I'm getting the quote ready, I'm looking at two more this evening and another on Sunday morning in Mullingar.”</blockquote>
-        <cite>Brian McLoughlin <span>Roscommon</span></cite>
+        <blockquote>“You're keeping us busy. I've looked at one job and I'm getting the quote ready, I'm looking at two more this evening and another on Sunday morning.”</blockquote>
+        <cite>Brian McLoughlin</cite>
       </div>
     </div>
 
@@ -983,7 +989,7 @@ img,svg,video{display:block;max-width:100%}
     <div>
       <h2 class="h" id="faq-h">Questions owners ask us.</h2>
       <div class="faq">
-        <details><summary><span class="n">01</span><h3>What does Solas do?</h3><span class="pm"></span></summary><div class="a"><p>We book home surveys for established kitchen and bathroom companies in Ireland. We run the ads, ask homeowners the right questions before they enquire, check every enquiry and book the survey into your diary. You turn up, measure and quote.</p></div></details>
+        <details><summary><span class="n">01</span><h3>What does Solas do?</h3><span class="pm"></span></summary><div class="a"><p>We book home surveys for established kitchen and bathroom companies in Ireland. We run the ads, ask homeowners the right questions before they enquire, check every enquiry and book the survey into your diary. You turn up, measure and quote.</p><p>Read more about how we run <a href="facebook-ads-agency-cork/">Facebook and Instagram ads</a> and <a href="google-ads-agency-cork/">Google ads</a> for trade firms, or about our work as a <a href="lead-generation-agency-cork/">lead generation agency in Cork</a>.</p></div></details>
         <details><summary><span class="n">02</span><h3>What is a booked home survey?</h3><span class="pm"></span></summary><div class="a"><p>It is an appointment for you to visit a homeowner's house to measure up and talk through their kitchen or bathroom. We only book it after the enquiry has been checked, so you are going to people who have told us about the job, their timing and their budget.</p></div></details>
         <details><summary><span class="n">03</span><h3>I tried ads and got tyre-kickers. Why is this different?</h3><span class="pm"></span></summary><div class="a"><p>That's fair. Most of the time it's the form and the follow-up, not the ads. Our form asks about the project, the area, whether they own the house and when they want to start. Every enquiry is checked and followed up for you, so you only see the ones who get through.</p></div></details>
         <details><summary><span class="n">04</span><h3>How much does it cost?</h3><span class="pm"></span></summary><div class="a"><p>Price depends on your area and setup. Kieran will go through it straight on the call. Your ad spend is separate and paid straight to Meta or Google.</p></div></details>
@@ -1080,7 +1086,7 @@ img,svg,video{display:block;max-width:100%}
         <p>Booked home surveys for kitchen and bathroom companies in Ireland. Based in Cork, working with companies nationwide.</p>
       </div>
       <div>
-        <h2>Pages</h2>
+        <p class="label fhd">Pages</p>
         <ul>
           <li><a href="./">Home</a></li>
           <li><a href="about-us/">About Us</a></li>
@@ -1094,7 +1100,7 @@ img,svg,video{display:block;max-width:100%}
         </ul>
       </div>
       <div>
-        <h2>Contact</h2>
+        <p class="label fhd">Contact</p>
         <ul>
           <li><a href="tel:+353838341503">083 834 1503</a></li>
           <li><a href="mailto:kieran@solasagency.ie">kieran@solasagency.ie</a></li>
